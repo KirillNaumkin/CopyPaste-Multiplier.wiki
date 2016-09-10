@@ -2,6 +2,9 @@ Welcome to the CopyPaste-Multiplier wiki!
 
 **HOW IT WORKS**
 * Copy settings as usual (Shift+RMB)
+
+![mod GUI](https://github.com/KirillNaumkin/CopyPaste-Multiplier/blob/master/graphics/GUI.png)
+
 * Set desired Multiplier if needed (by default it's 1, e.g. standard count will be pasted)
 * Paste settings as usual (Shift+LMB) - standard requested count is multiplied with the Multiplier
 
